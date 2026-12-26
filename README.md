@@ -29,4 +29,4 @@ Pure RL struggles when a raw base model rarely hits the right format on its own.
 
 Want to run the live-SQLite Judge unit tests or reproduce the 3-stage T4 experiment?
 
-👉 Read **[AGENT_REPLICATE.md](./AGENT_REPLICATE.md)**
+Read **[AGENT_REPLICATE.md](./AGENT_REPLICATE.md)**
